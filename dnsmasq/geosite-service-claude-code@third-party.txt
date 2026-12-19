@@ -1,0 +1,11 @@
+api.github.com
+browser-intake-us5-datadoghq.com
+challenges.cloudflare.com
+formulae.brew.sh
+github.com
+hcaptcha.com
+http-intake.logs.us5.datadoghq.com
+raw.githubusercontent.com
+registry.npmjs.org
+review.googlesource.com
+storage.googleapis.com
