@@ -1,0 +1,6 @@
+analytics-sg.tiktok.com
+analytics.tiktok.com
+disney.my.sentry.io
+insights-collector.gog.com
+log-upload-os.hoyoverse.com
+sentry.ppy.sh

@@ -1,0 +1,17 @@
+service-ai: Surge output skipped domain regexp ^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
+service-chatgpt: Surge output skipped domain regexp ^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
+service-codex: Surge output skipped domain regexp ^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
+service-openai: Surge output skipped domain regexp ^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
+sukka-apple-services:28 ignored IP-CIDR
+sukka-apple-services:31 ignored IP-CIDR6
+sukka-apple-services:32 ignored IP-CIDR6
+sukka-apple-services:33 ignored IP-CIDR6
+sukka-apple-services:34 ignored IP-CIDR6
+sukka-apple-services:37 ignored PROCESS-NAME
+sukka-apple-services:38 ignored PROCESS-NAME
+sukka-apple-services:39 ignored PROCESS-NAME
+sukka-apple-services:59 ignored PROCESS-NAME
+sukka-apple-services:60 ignored PROCESS-NAME
+sukka-apple-services:61 ignored PROCESS-NAME
+sukka-apple-services:62 ignored PROCESS-NAME
+sukka-apple-services:63 ignored PROCESS-NAME
